@@ -1,3 +1,5 @@
+![Pokemon Controller Companion](docs/images/banner.png)
+
 # Pokemon Controller Companion
 
 A small client add-on for **Cobblemon** on NeoForge 1.21.1 that makes the game fully playable with a
@@ -24,6 +26,16 @@ Backpack, Xaero's World Map / Minimap, Patchouli (Cobblepedia).
 Download `pokemon_controls-<version>.jar` from [Releases](../../releases) and put it in your
 instance's `mods` folder. Open the help screen from the pause menu ("Controller buttons") to see
 every button. Settings: `config/pokemon_controls.json` or Mods > Pokemon Controller Companion > Config.
+
+## Screenshots
+
+![What it adds](docs/images/features.png)
+
+![Cobblemon on a controller](docs/images/controls.png)
+
+![The "Controller buttons" help screen](docs/images/help.png)
+
+The help screen image is a render of the mod's own screen, not an in-game capture.
 
 ## Features
 

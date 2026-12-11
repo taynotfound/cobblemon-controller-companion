@@ -6,6 +6,7 @@ license="MIT"
 modId="pokemon_controls"
 version="1.0.2"
 displayName="Pokemon Controller Companion"
+logoFile="icon.png"
 authors="tay"
 description='''Controller support for Cobblemon through Controlify.
 
