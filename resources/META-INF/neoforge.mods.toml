@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="pokemon_controls"
+version="1.0.2"
+displayName="Pokemon Controller Companion"
+authors="tay"
+description='''Controller support for Cobblemon through Controlify.
+
+Adds controller buttons for Cobblemon's keys (send out, party, summary, hide party), a cursor in every Cobblemon screen (battle, PC, Pokedex, starter pick, trade...), fixes the stick not counting as "forward" for riding boosts, and shows an in-game list of every button: on joining, in the pause menu, in the wheel menu, and as this mod's Config button.'''
+
+[[dependencies.pokemon_controls]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pokemon_controls]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pokemon_controls]]
+modId="cobblemon"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.pokemon_controls]]
+modId="controlify"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="CLIENT"
+
+[[mixins]]
+config = "pokemon_controls.mixins.json"

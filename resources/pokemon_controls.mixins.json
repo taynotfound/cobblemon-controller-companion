@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "net.tay.pokecontrols.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BattleStopGuardMixin",
+    "CallbackGuardMixin"
+  ],
+  "client": [
+    "CobblemonKeyNameMixin",
+    "KeyDisplayNameMixin",
+    "PhoneQuestsScrollMixin",
+    "PhoneTrackingScrollMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
