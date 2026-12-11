@@ -27,8 +27,6 @@ every button. Settings: `config/pokemon_controls.json` or Mods > Pokemon Control
 
 ## Features
 
-NeoForge 1.21.1 add-on for Cobblemon + Controlify. Does not modify Cobblemon.
-
 * Controlify bindings (Controls > "Pokémon"): send out (X), party & summary (B), party prev/next
   (D-pad left/down), hide party, backpack, drop one item, controller help. They press Cobblemon's own
   key mappings by name each tick (hold + one click).
